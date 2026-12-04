@@ -2,3 +2,4 @@
 import Theorems.StarOfDavid.A
 import Theorems.StarOfDavid.B
 import Theorems.StarOfDavid.Equiv
+import Theorems.StarOfDavid.Proof

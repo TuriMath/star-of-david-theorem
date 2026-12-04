@@ -1,0 +1,14 @@
+{
+  "slug": "StarOfDavid",
+  "issue": "TuriMath/star-of-david-theorem#1",
+  "tier": 3,
+  "source": "Gould, Fibonacci Quarterly 10 (1972); Hillman & Hoggatt",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Nat.cast_choose", "Nat.factorial_succ", "Nat.factorization_gcd", "Nat.factorization_mul", "Nat.eq_of_factorization_eq", "Nat.Prime.pow_dvd_iff_le_factorization", "Nat.gcd_mul_left"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Write a=k, b=n-k. Factorial identities scale all six binomials by m=(b+1)n(n+1) times C(n+1,k+1), reducing to gcd of two explicit polynomial triples; equality of those proved prime by prime with p-adic valuations (consecutive integers, ultrametric inequalities for a+b), final min-equality by omega after case split. Plain omega on the whole valuation goal timed out; splitting the three 'one of each consecutive pair is 0' cases first fixed it."
+}

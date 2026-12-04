@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+ad7f39b91b2d3ebe6e80241f74c8d0f1e89896fc6f75a1e968627206edc38db4  Theorems/StarOfDavid/A.lean
+adad076f6f91f6748ab43f5c8b9771ca6a8899dfd75cc196acf9b49313d7d916  Theorems/StarOfDavid/B.lean
+e1ff1f1c010065077da85714c861dad60d310d553fdab0520c31764174b2b116  Theorems/StarOfDavid/Equiv.lean
